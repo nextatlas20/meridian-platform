@@ -1,0 +1,11 @@
+{
+  "name": "identity",
+  "owner": "trust-and-safety",
+  "tier": 1,
+  "dependencies": [
+    {"package": "pyjwt", "version": "2.7.0"},
+    {"package": "requests", "version": "2.31.0"},
+    {"package": "fastapi", "version": "0.109.0"},
+    {"package": "pydantic", "version": "2.5.3"}
+  ]
+}
