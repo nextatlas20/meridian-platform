@@ -1,0 +1,13 @@
+{
+  "name": "search",
+  "owner": "discovery",
+  "tier": 2,
+  "dependencies": [
+    {"package": "numpy", "version": "1.26.4"},
+    {"package": "pandas", "version": "2.2.1"},
+    {"package": "tantivy", "version": "0.22.0"},
+    {"package": "orjson", "version": "3.9.13"},
+    {"package": "fastapi", "version": "0.110.0"},
+    {"package": "minio", "version": "7.2.5"}
+  ]
+}

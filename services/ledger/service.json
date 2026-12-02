@@ -1,0 +1,14 @@
+{
+  "name": "ledger",
+  "owner": "finance-platform",
+  "tier": 1,
+  "dependencies": [
+    {"package": "sqlalchemy", "version": "2.0.25"},
+    {"package": "psycopg2-binary", "version": "2.9.9"},
+    {"package": "redis", "version": "5.0.1"},
+    {"package": "celery", "version": "5.3.6"},
+    {"package": "pydantic", "version": "2.6.4"},
+    {"package": "orjson", "version": "3.9.13"},
+    {"package": "pycurl", "version": "7.45.2"}
+  ]
+}

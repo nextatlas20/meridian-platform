@@ -3,9 +3,11 @@
   "owner": "trust-and-safety",
   "tier": 1,
   "dependencies": [
-    {"package": "pyjwt", "version": "2.7.0"},
+    {"package": "pyjwt", "version": "2.8.0"},
+    {"package": "cryptography", "version": "42.0.5"},
     {"package": "requests", "version": "2.31.0"},
-    {"package": "fastapi", "version": "0.109.0"},
-    {"package": "pydantic", "version": "2.5.3"}
+    {"package": "fastapi", "version": "0.110.0"},
+    {"package": "pydantic", "version": "2.6.4"},
+    {"package": "urllib3", "version": "2.2.1"}
   ]
 }

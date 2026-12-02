@@ -1,0 +1,28 @@
+{
+  "release_branch": "release/2026.09",
+  "service_count": 2,
+  "package_count": 2,
+  "status_counts": {
+    "APPROVED": 2,
+    "RESTRICTED": 0,
+    "DENIED": 0,
+    "UNKNOWN": 0
+  },
+  "packages": [
+    {
+      "name": "fastapi",
+      "license": "MIT",
+      "status": "APPROVED",
+      "versions": ["0.109.0"],
+      "services": ["checkout", "identity"]
+    },
+    {
+      "name": "requests",
+      "license": "Apache-2.0",
+      "status": "APPROVED",
+      "versions": ["2.31.0"],
+      "services": ["checkout", "identity"]
+    }
+  ],
+  "blockers": []
+}
